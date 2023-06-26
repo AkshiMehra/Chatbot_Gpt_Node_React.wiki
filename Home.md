@@ -9,8 +9,6 @@
 
 * Install the dependencies `npm install`
 
-* Replace the configuration data with your own data in the index.js file
-
 * Run the index.js file:`node index`
 
 ### Frontend
